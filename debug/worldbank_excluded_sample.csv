@@ -1,4 +1,7 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"Agriculture Economist, Washington, DC",https://unjobs.org/vacancies/1796101273173,,bank_no_match
+worldbank,"Extended Term Consultant, Abuja",https://unjobs.org/vacancies/1796101272309,,bank_exclude
+worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1796101270955,,bank_exclude
 worldbank,"Financial Management Specialist, Pakistan",https://unjobs.org/vacancies/1795842061384,,bank_no_match
 worldbank,"E T Consultant - Coastal Infrastructure Engineer, New Delhi",https://unjobs.org/vacancies/1795842068853,,bank_exclude
 worldbank,"E T Consultant - Nature Based Solutions Specialist, New Delhi",https://unjobs.org/vacancies/1795842068008,,bank_exclude
@@ -32,20 +35,11 @@ worldbank,"Program Analyst, Fleet Management, Washington, DC",https://unjobs.org
 worldbank,"Finance Officer, Riyadh",https://unjobs.org/vacancies/1795150874743,,bank_no_match
 worldbank,"E T Consultant, Chennai, India",https://unjobs.org/vacancies/1795150871295,,bank_exclude
 worldbank,"E T Consultant (Associate Solutions Engineer), Washington, DC",https://unjobs.org/vacancies/1795064475275,,bank_exclude
-worldbank,"E T Consultant, Accra",https://unjobs.org/vacancies/1795064473351,,bank_exclude
 worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1795064472511,,bank_exclude
 worldbank,"Practice Manager, Farming and Agribusiness, LCR, Washington, DC",https://unjobs.org/vacancies/1795064471435,,bank_no_match
 worldbank,"E T Consultant, Sydney, Australia",https://unjobs.org/vacancies/1795064470632,,bank_exclude
 worldbank,"Senior Operations Officer, Rabat",https://unjobs.org/vacancies/1795064468447,,bank_no_match
-worldbank,"Investment Officer, Energy Investments, Solutions & Impact, Washington, DC",https://unjobs.org/vacancies/1794978082471,,bank_no_match
-worldbank,"ET Consultant, Kigali",https://unjobs.org/vacancies/1794978084302,,bank_exclude
 worldbank,"Lead Mining Specialist, Washington, DC",https://unjobs.org/vacancies/1794978083344,,bank_no_match
 worldbank,"Audit Analyst, Washington, DC",https://unjobs.org/vacancies/1794978073029,,bank_no_match
-worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1794891689503,,bank_exclude
-worldbank,"ETT - Administrative Assistant, Chennai, India",https://unjobs.org/vacancies/1794891688653,,bank_no_match
-worldbank,"Senior Mining Specialist, Kinshasa",https://unjobs.org/vacancies/1794891685556,,bank_no_match
-worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1794632919271,,bank_exclude
 worldbank,"Senior Financial Sector Specialist, Washington, DC",https://unjobs.org/vacancies/1794632918249,,bank_no_match
-worldbank,"E T Consultant -Analyst Communications DECEA, Washington, DC",https://unjobs.org/vacancies/1794546072549,,bank_exclude
-worldbank,"E T Consultant - Analyst, Washington, DC",https://unjobs.org/vacancies/1794546071602,,bank_exclude
 worldbank,"ET Temporary - IT Support, Santo Domingo",https://unjobs.org/vacancies/1794027672052,,bank_no_match
