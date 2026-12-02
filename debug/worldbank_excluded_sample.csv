@@ -1,4 +1,9 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1796187662344,,bank_exclude
+worldbank,"Senior Mining Specialist, Kinshasa",https://unjobs.org/vacancies/1796187661746,,bank_no_match
+worldbank,"Lead Agriculture Economist, Abidjan",https://unjobs.org/vacancies/1796187660550,,bank_no_match
+worldbank,"E T Temporary, Minsk",https://unjobs.org/vacancies/1796187659917,,bank_no_match
+worldbank,"Lead Trade Specialist, Washington, DC",https://unjobs.org/vacancies/1796187658696,,bank_no_match
 worldbank,"Agriculture Economist, Washington, DC",https://unjobs.org/vacancies/1796101273173,,bank_no_match
 worldbank,"Extended Term Consultant, Abuja",https://unjobs.org/vacancies/1796101272309,,bank_exclude
 worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1796101270955,,bank_exclude
@@ -35,11 +40,8 @@ worldbank,"Program Analyst, Fleet Management, Washington, DC",https://unjobs.org
 worldbank,"Finance Officer, Riyadh",https://unjobs.org/vacancies/1795150874743,,bank_no_match
 worldbank,"E T Consultant, Chennai, India",https://unjobs.org/vacancies/1795150871295,,bank_exclude
 worldbank,"E T Consultant (Associate Solutions Engineer), Washington, DC",https://unjobs.org/vacancies/1795064475275,,bank_exclude
-worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1795064472511,,bank_exclude
 worldbank,"Practice Manager, Farming and Agribusiness, LCR, Washington, DC",https://unjobs.org/vacancies/1795064471435,,bank_no_match
 worldbank,"E T Consultant, Sydney, Australia",https://unjobs.org/vacancies/1795064470632,,bank_exclude
 worldbank,"Senior Operations Officer, Rabat",https://unjobs.org/vacancies/1795064468447,,bank_no_match
-worldbank,"Lead Mining Specialist, Washington, DC",https://unjobs.org/vacancies/1794978083344,,bank_no_match
-worldbank,"Audit Analyst, Washington, DC",https://unjobs.org/vacancies/1794978073029,,bank_no_match
 worldbank,"Senior Financial Sector Specialist, Washington, DC",https://unjobs.org/vacancies/1794632918249,,bank_no_match
 worldbank,"ET Temporary - IT Support, Santo Domingo",https://unjobs.org/vacancies/1794027672052,,bank_no_match
