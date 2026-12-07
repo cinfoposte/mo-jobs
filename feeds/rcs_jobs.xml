@@ -5,7 +5,14 @@
     <link>https://unjobs.org/organizations/rcs</link>
     <description>Latest job vacancies for RCS – Resident Coordinator System sourced from UNjobs.org. JPO positions are excluded.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:30:34 +0000</lastBuildDate>
     <atom:link href="https://cinfoposte.github.io/mo-jobs/feeds/rcs_jobs.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HEAD OF RESIDENT COORDINATOR OFFICE, P4</title>
+      <link>https://unjobs.org/vacancies/1796580050829</link>
+      <guid isPermaLink="false">9af00827c0ea10f381d6ab0e9baf978e</guid>
+      <pubDate>Mon, 07 Dec 2026 01:30:34 +0000</pubDate>
+      <description />
+    </item>
   </channel>
 </rss>
