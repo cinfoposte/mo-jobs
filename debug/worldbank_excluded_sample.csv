@@ -1,4 +1,14 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"Conference Analyst, Washington, DC",https://unjobs.org/vacancies/1796878873475,,bank_no_match
+worldbank,"E T Consultant, Antananarivo",https://unjobs.org/vacancies/1796878872481,,bank_exclude
+worldbank,"E T Consultant (Associate Data Engineer), Sofia",https://unjobs.org/vacancies/1796878871568,,bank_exclude
+worldbank,"Art Curation Analyst, Washington, DC",https://unjobs.org/vacancies/1796878870553,,bank_no_match
+worldbank,"Associate AI Solutions Officer, Singapore",https://unjobs.org/vacancies/1796878868238,,bank_no_match
+worldbank,"Senior AI Solutions Engineer (Lead Applied AI Officer), Singapore",https://unjobs.org/vacancies/1796878867778,,bank_no_match
+worldbank,"E T Consultant (Associate Product Owner), Washington, DC",https://unjobs.org/vacancies/1796878866840,,bank_exclude
+worldbank,"Art Curation Analyst - Registrar and Associate Art Curator, Washington, DC",https://unjobs.org/vacancies/1796878865792,,bank_no_match
+worldbank,"Senior External Affairs Officer, Washington, DC",https://unjobs.org/vacancies/1796878864783,,bank_no_match
+worldbank,"Director, Corporate Affairs and Administration (SECCA), WBG Corporate Secretariat, Washington, DC",https://unjobs.org/vacancies/1796878863082,,bank_no_match
 worldbank,"E T Consultant, Chennai, India",https://unjobs.org/vacancies/1796792470712,,bank_exclude
 worldbank,"Extended Term Consultant - Farming and Agribusiness, New Delhi",https://unjobs.org/vacancies/1796792471403,,bank_exclude
 worldbank,"E T Consultant - Technical Specialist, Washington, DC",https://unjobs.org/vacancies/1796792467828,,bank_exclude
@@ -17,7 +27,6 @@ worldbank,"Lead Agriculture Economist, Abidjan",https://unjobs.org/vacancies/179
 worldbank,"E T Temporary, Minsk",https://unjobs.org/vacancies/1796187659917,,bank_no_match
 worldbank,"Lead Trade Specialist, Washington, DC",https://unjobs.org/vacancies/1796187658696,,bank_no_match
 worldbank,"Agriculture Economist, Washington, DC",https://unjobs.org/vacancies/1796101273173,,bank_no_match
-worldbank,"Extended Term Consultant, Abuja",https://unjobs.org/vacancies/1796101272309,,bank_exclude
 worldbank,"Financial Management Specialist, Pakistan",https://unjobs.org/vacancies/1795842061384,,bank_no_match
 worldbank,"Associate Platform Engineer, Washington, DC",https://unjobs.org/vacancies/1795842067126,,bank_no_match
 worldbank,"E T Consultant, Cairo",https://unjobs.org/vacancies/1795842066300,,bank_exclude
@@ -25,7 +34,6 @@ worldbank,"Senior Finance Officer, Vienna",https://unjobs.org/vacancies/17958420
 worldbank,"Senior Country Economist, Phnom Penh",https://unjobs.org/vacancies/1795842064570,,bank_no_match
 worldbank,"E T Consultant-Health Sector Stakeholder Outreach & Knowledge Management, Washington, DC",https://unjobs.org/vacancies/1795842062943,,bank_exclude
 worldbank,"E T Consultant, Yaounde",https://unjobs.org/vacancies/1795669276838,,bank_exclude
-worldbank,"Senior Risk Officer, Washington, DC",https://unjobs.org/vacancies/1795669276022,,bank_no_match
 worldbank,"Extended Term Temporary, Chennai, India",https://unjobs.org/vacancies/1795669265383,,bank_no_match
 worldbank,"Health Specialist, Prevention and Health Promotion, Chennai, India",https://unjobs.org/vacancies/1795496472614,,bank_no_match
 worldbank,"E T Consultant, Port Moresby",https://unjobs.org/vacancies/1795496471714,,bank_exclude
