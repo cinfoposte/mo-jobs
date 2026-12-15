@@ -1,4 +1,7 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"Manager, Private Sector, FCI, IFC and MIGA Unit of IEG (IEGPS), Washington, DC 20433 USA, DC",https://unjobs.org/vacancies/1797310886060,,bank_no_match
+worldbank,"Economist, Accra",https://unjobs.org/vacancies/1797310890499,,bank_no_match
+worldbank,"E T Consultant – Technical case writer, Washington, DC",https://unjobs.org/vacancies/1797310888051,,bank_exclude
 worldbank,"E T Consultant (UX Experience Design Analyst), Washington, DC",https://unjobs.org/vacancies/1797051679572,,bank_exclude
 worldbank,"E T Temporary - Program Assistant - Global Wildlife Program, Washington, DC",https://unjobs.org/vacancies/1797051678634,,bank_no_match
 worldbank,"Special Assistant to the Regional Vice President, Latin America and the Caribbean, Washington, DC",https://unjobs.org/vacancies/1797051672768,,bank_no_match
@@ -18,7 +21,6 @@ worldbank,"Art Curation Analyst - Registrar and Associate Art Curator, Washingto
 worldbank,"Senior External Affairs Officer, Washington, DC",https://unjobs.org/vacancies/1796878864783,,bank_no_match
 worldbank,"Director, Corporate Affairs and Administration (SECCA), WBG Corporate Secretariat, Washington, DC",https://unjobs.org/vacancies/1796878863082,,bank_no_match
 worldbank,"E T Consultant, Chennai, India",https://unjobs.org/vacancies/1796792470712,,bank_exclude
-worldbank,"Extended Term Consultant - Farming and Agribusiness, New Delhi",https://unjobs.org/vacancies/1796792471403,,bank_exclude
 worldbank,"E T Consultant - Technical Specialist, Washington, DC",https://unjobs.org/vacancies/1796792467828,,bank_exclude
 worldbank,"E T Consultant - Fiduciary Specialist, Washington, DC",https://unjobs.org/vacancies/1796792467087,,bank_exclude
 worldbank,"E T Consultant - Senior Technical Specialist, Washington, DC",https://unjobs.org/vacancies/1796792465848,,bank_exclude
@@ -32,5 +34,3 @@ worldbank,"E T Consultant - Environmental and Social Analyst, Dakar",https://unj
 worldbank,"Lead Agriculture Economist, Abidjan",https://unjobs.org/vacancies/1796187660550,,bank_no_match
 worldbank,"E T Temporary, Minsk",https://unjobs.org/vacancies/1796187659917,,bank_no_match
 worldbank,"Lead Trade Specialist, Washington, DC",https://unjobs.org/vacancies/1796187658696,,bank_no_match
-worldbank,"Agriculture Economist, Washington, DC",https://unjobs.org/vacancies/1796101273173,,bank_no_match
-worldbank,"Extended Term Temporary, Chennai, India",https://unjobs.org/vacancies/1795669265383,,bank_no_match
