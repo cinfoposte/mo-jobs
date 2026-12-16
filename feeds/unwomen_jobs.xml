@@ -5,7 +5,21 @@
     <link>https://unjobs.org/organizations/un-women</link>
     <description>Latest job vacancies for UN Women sourced from UNjobs.org. JPO positions are excluded.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:17:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:29:20 +0000</lastBuildDate>
     <atom:link href="https://cinfoposte.github.io/mo-jobs/feeds/unwomen_jobs.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UN Women: Operations Manager, Damascus, Syria, P3 FTA</title>
+      <link>https://unjobs.org/vacancies/1797397283724</link>
+      <guid isPermaLink="false">312630968e04e2dbbf3dba081124a58b</guid>
+      <pubDate>Wed, 16 Dec 2026 09:29:20 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>UN Women: Programme Specialist, Women Peace and Security, Damascus, Syria, P3 Temporary Appointment (364 days)</title>
+      <link>https://unjobs.org/vacancies/1797397283509</link>
+      <guid isPermaLink="false">3dfff753cde8c3e0c8766d82345d4ebe</guid>
+      <pubDate>Wed, 16 Dec 2026 09:29:20 +0000</pubDate>
+      <description />
+    </item>
   </channel>
 </rss>
