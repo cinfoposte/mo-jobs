@@ -1,4 +1,12 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1798002092465,,bank_exclude
+worldbank,"E T Consultant: Global Minimum Wage Database, Washington, DC",https://unjobs.org/vacancies/1798002085458,,bank_exclude
+worldbank,"E T Consultant (Salesforce Architect), Sofia",https://unjobs.org/vacancies/1798002083165,,bank_exclude
+worldbank,"E T Consultant (DevOps Engineer), Chennai, India",https://unjobs.org/vacancies/1798002081320,,bank_exclude
+worldbank,"E T Consultant, Algiers",https://unjobs.org/vacancies/1798002075159,,bank_exclude
+worldbank,"Chief / Principal Investment Officer – Energy, Washington, DC",https://unjobs.org/vacancies/1798002074234,,bank_no_match
+worldbank,"E T Consultant (AI Engineer), Sofia",https://unjobs.org/vacancies/1798002073320,,bank_exclude
+worldbank,"E T Consultant – Chemicals & Fertilizers, Washington, DC",https://unjobs.org/vacancies/1798002067215,,bank_exclude
 worldbank,"Senior Tourism Specialist, Washington, DC",https://unjobs.org/vacancies/1797915674135,,bank_no_match
 worldbank,"E T Temporary, Washington, DC",https://unjobs.org/vacancies/1797915673271,,bank_no_match
 worldbank,"E T Temporary, Baghdad",https://unjobs.org/vacancies/1797915672403,,bank_no_match
@@ -15,7 +23,6 @@ worldbank,"Senior Natural Resources Management Specialist, Hanoi",https://unjobs
 worldbank,"E T Temporary, Praia",https://unjobs.org/vacancies/1797570075285,,bank_no_match
 worldbank,"Research Analyst, Washington, DC",https://unjobs.org/vacancies/1797570074388,,bank_no_match
 worldbank,"Manager, Treasury Technology, Washington, DC",https://unjobs.org/vacancies/1797570073492,,bank_no_match
-worldbank,"E T Consultant - Corporate Governance Officer – IDA/FCV Countries, Middle East, Cairo",https://unjobs.org/vacancies/1797483666976,,bank_exclude
 worldbank,"Service Management Officer, Washington, DC",https://unjobs.org/vacancies/1797397277819,,bank_no_match
 worldbank,"Senior HR Assistant, Recruitment, Nairobi",https://unjobs.org/vacancies/1797397276948,,bank_no_match
 worldbank,"E T Consultant - Program Cordinator, Washington, DC",https://unjobs.org/vacancies/1797397276047,,bank_exclude
