@@ -1,4 +1,11 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"E T Temporary, Seoul",https://unjobs.org/vacancies/1797915674978,,bank_no_match
+worldbank,"E T Consultant, Seoul",https://unjobs.org/vacancies/1797915675976,,bank_exclude
+worldbank,"Financial Management Analyst, Honiara",https://unjobs.org/vacancies/1798088474075,,bank_no_match
+worldbank,"Program Assistant, Chennai, India",https://unjobs.org/vacancies/1798088472768,,bank_no_match
+worldbank,"E T T - Team Assistant, Cap Haitien, Haiti",https://unjobs.org/vacancies/1798088471969,,bank_no_match
+worldbank,"Financial Analyst, Washington, DC",https://unjobs.org/vacancies/1798088470537,,bank_no_match
+worldbank,"Economist, Abidjan",https://unjobs.org/vacancies/1798088466660,,bank_no_match
 worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1798002092465,,bank_exclude
 worldbank,"E T Consultant: Global Minimum Wage Database, Washington, DC",https://unjobs.org/vacancies/1798002085458,,bank_exclude
 worldbank,"E T Consultant (Salesforce Architect), Sofia",https://unjobs.org/vacancies/1798002083165,,bank_exclude
@@ -37,13 +44,8 @@ worldbank,"E T Temporary - Program Assistant - Global Wildlife Program, Washingt
 worldbank,"E T Consultant (Program Analyst), Washington, DC",https://unjobs.org/vacancies/1797051671644,,bank_exclude
 worldbank,"E T Consultant (Data & AI Analyst), Washington, DC",https://unjobs.org/vacancies/1796965271178,,bank_exclude
 worldbank,"E T Consultant -Social Development Specialist, Lagos, Nigeria",https://unjobs.org/vacancies/1796965270062,,bank_exclude
-worldbank,"Conference Analyst, Washington, DC",https://unjobs.org/vacancies/1796878873475,,bank_no_match
-worldbank,"E T Consultant (Associate Data Engineer), Sofia",https://unjobs.org/vacancies/1796878871568,,bank_exclude
 worldbank,"Art Curation Analyst, Washington, DC",https://unjobs.org/vacancies/1796878870553,,bank_no_match
 worldbank,"Associate AI Solutions Officer, Singapore",https://unjobs.org/vacancies/1796878868238,,bank_no_match
 worldbank,"Senior AI Solutions Engineer (Lead Applied AI Officer), Singapore",https://unjobs.org/vacancies/1796878867778,,bank_no_match
-worldbank,"E T Consultant (Associate Product Owner), Washington, DC",https://unjobs.org/vacancies/1796878866840,,bank_exclude
 worldbank,"Art Curation Analyst - Registrar and Associate Art Curator, Washington, DC",https://unjobs.org/vacancies/1796878865792,,bank_no_match
-worldbank,"Senior External Affairs Officer, Washington, DC",https://unjobs.org/vacancies/1796878864783,,bank_no_match
 worldbank,"Director, Corporate Affairs and Administration (SECCA), WBG Corporate Secretariat, Washington, DC",https://unjobs.org/vacancies/1796878863082,,bank_no_match
-worldbank,"Senior Executive Assistant, Washington, DC",https://unjobs.org/vacancies/1796706081873,,bank_no_match
