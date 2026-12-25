@@ -1,6 +1,13 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"E T Consultant, Seoul",https://unjobs.org/vacancies/1798174859152,,bank_exclude
+worldbank,"E T Temporary, Seoul",https://unjobs.org/vacancies/1798174862557,,bank_no_match
+worldbank,"E T Temporary, New Delhi",https://unjobs.org/vacancies/1798174864178,,bank_no_match
+worldbank,"E T Consultant - Operations Analyst, La Paz",https://unjobs.org/vacancies/1798174863764,,bank_exclude
+worldbank,"E T Consultant, La Paz",https://unjobs.org/vacancies/1798174863089,,bank_exclude
+worldbank,"Financial Analyst, Derivatives and Capital Markets, London",https://unjobs.org/vacancies/1798174861295,,bank_no_match
+worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1798174860040,,bank_exclude
+worldbank,"E T Consultant, Rome",https://unjobs.org/vacancies/1798174857903,,bank_exclude
 worldbank,"E T Temporary, Seoul",https://unjobs.org/vacancies/1797915674978,,bank_no_match
-worldbank,"E T Consultant, Seoul",https://unjobs.org/vacancies/1797915675976,,bank_exclude
 worldbank,"Financial Management Analyst, Honiara",https://unjobs.org/vacancies/1798088474075,,bank_no_match
 worldbank,"Program Assistant, Chennai, India",https://unjobs.org/vacancies/1798088472768,,bank_no_match
 worldbank,"E T T - Team Assistant, Cap Haitien, Haiti",https://unjobs.org/vacancies/1798088471969,,bank_no_match
@@ -22,7 +29,6 @@ worldbank,"Practice Manager, Digital, SAR, New Delhi",https://unjobs.org/vacanci
 worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1797915669114,,bank_exclude
 worldbank,"E T Temporary (IT Value Management), Sofia",https://unjobs.org/vacancies/1797656476504,,bank_no_match
 worldbank,"E T Consultant -Knowledge Management Coordinator, Washington, DC",https://unjobs.org/vacancies/1797656475555,,bank_exclude
-worldbank,"E T Consultant - Agri Inputs, Washington, DC",https://unjobs.org/vacancies/1797656474653,,bank_exclude
 worldbank,"E T Consultant (Product Manager), Washington, DC",https://unjobs.org/vacancies/1797656473768,,bank_exclude
 worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1797656471992,,bank_exclude
 worldbank,"Team Assistant, Pretoria",https://unjobs.org/vacancies/1797656469395,,bank_no_match
@@ -42,10 +48,4 @@ worldbank,"E T Consultant – Technical case writer, Washington, DC",https://unj
 worldbank,"E T Consultant (UX Experience Design Analyst), Washington, DC",https://unjobs.org/vacancies/1797051679572,,bank_exclude
 worldbank,"E T Temporary - Program Assistant - Global Wildlife Program, Washington, DC",https://unjobs.org/vacancies/1797051678634,,bank_no_match
 worldbank,"E T Consultant (Program Analyst), Washington, DC",https://unjobs.org/vacancies/1797051671644,,bank_exclude
-worldbank,"E T Consultant (Data & AI Analyst), Washington, DC",https://unjobs.org/vacancies/1796965271178,,bank_exclude
 worldbank,"E T Consultant -Social Development Specialist, Lagos, Nigeria",https://unjobs.org/vacancies/1796965270062,,bank_exclude
-worldbank,"Art Curation Analyst, Washington, DC",https://unjobs.org/vacancies/1796878870553,,bank_no_match
-worldbank,"Associate AI Solutions Officer, Singapore",https://unjobs.org/vacancies/1796878868238,,bank_no_match
-worldbank,"Senior AI Solutions Engineer (Lead Applied AI Officer), Singapore",https://unjobs.org/vacancies/1796878867778,,bank_no_match
-worldbank,"Art Curation Analyst - Registrar and Associate Art Curator, Washington, DC",https://unjobs.org/vacancies/1796878865792,,bank_no_match
-worldbank,"Director, Corporate Affairs and Administration (SECCA), WBG Corporate Secretariat, Washington, DC",https://unjobs.org/vacancies/1796878863082,,bank_no_match
