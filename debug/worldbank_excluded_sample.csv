@@ -1,4 +1,5 @@
 org_key,title,unjobs_url,original_url,exclusion_reason
+worldbank,"E T Consultant, Rome",https://unjobs.org/vacancies/1798261263573,,bank_exclude
 worldbank,"E T Consultant, Seoul",https://unjobs.org/vacancies/1798174859152,,bank_exclude
 worldbank,"E T Temporary, Seoul",https://unjobs.org/vacancies/1798174862557,,bank_no_match
 worldbank,"E T Temporary, New Delhi",https://unjobs.org/vacancies/1798174864178,,bank_no_match
@@ -28,7 +29,6 @@ worldbank,"E T Consultant Productivity Consultant, Washington, DC",https://unjob
 worldbank,"Practice Manager, Digital, SAR, New Delhi",https://unjobs.org/vacancies/1797915670651,,bank_no_match
 worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1797915669114,,bank_exclude
 worldbank,"E T Temporary (IT Value Management), Sofia",https://unjobs.org/vacancies/1797656476504,,bank_no_match
-worldbank,"E T Consultant -Knowledge Management Coordinator, Washington, DC",https://unjobs.org/vacancies/1797656475555,,bank_exclude
 worldbank,"E T Consultant (Product Manager), Washington, DC",https://unjobs.org/vacancies/1797656473768,,bank_exclude
 worldbank,"E T Consultant, Washington, DC",https://unjobs.org/vacancies/1797656471992,,bank_exclude
 worldbank,"Team Assistant, Pretoria",https://unjobs.org/vacancies/1797656469395,,bank_no_match
@@ -45,7 +45,7 @@ worldbank,"(Senior) Environmental and Social Development Specialist (FI), Washin
 worldbank,"Manager, Private Sector, FCI, IFC and MIGA Unit of IEG (IEGPS), Washington, DC 20433 USA, DC",https://unjobs.org/vacancies/1797310886060,,bank_no_match
 worldbank,"Economist, Accra",https://unjobs.org/vacancies/1797310890499,,bank_no_match
 worldbank,"E T Consultant – Technical case writer, Washington, DC",https://unjobs.org/vacancies/1797310888051,,bank_exclude
-worldbank,"E T Consultant (UX Experience Design Analyst), Washington, DC",https://unjobs.org/vacancies/1797051679572,,bank_exclude
 worldbank,"E T Temporary - Program Assistant - Global Wildlife Program, Washington, DC",https://unjobs.org/vacancies/1797051678634,,bank_no_match
 worldbank,"E T Consultant (Program Analyst), Washington, DC",https://unjobs.org/vacancies/1797051671644,,bank_exclude
 worldbank,"E T Consultant -Social Development Specialist, Lagos, Nigeria",https://unjobs.org/vacancies/1796965270062,,bank_exclude
+worldbank,"Art Curation Analyst, Washington, DC",https://unjobs.org/vacancies/1796878870553,,bank_no_match
